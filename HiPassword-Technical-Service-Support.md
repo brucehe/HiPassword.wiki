@@ -26,8 +26,20 @@ The password you create exists on the machine, under your control, and will not 
 - Biometric Unlock:
 Instead of creating and maintaining a separate password to access HiPassword, you can use Face ID or fingerprint to unlock HiPassword, ensuring that only you can access it.
 
-If you have any questions during use, you can contact us through the following method:
 
+- Subscription instructions
+Subscription name: Pro Version Monthly(1 month), Pro Version Yearly(12 months).
+Payment will be charged to your iTunes account at the confirmation of purchase.
+Subscription automatically renews unless it is canceled at least 24 hours before the end of the current period.  Your account will be charged for renewal within 24 hours prior to the end of the current period.
+You can manage the subscriptions or turn off auto-renewal by going to your account settings on the App Store after purchase.
+
+Terms of Use:
+https://docs.qq.com/doc/p/02cb1304bf99d814c03d0e088b2202e73c4bc2ef
+
+User Privacy Policy:
+https://docs.qq.com/doc/p/ede409b6cf32beb5449c6873717094669e4c2523
+
+If you have any questions during use, you can contact us through the following method:
 E-mail: hegelzorro@126.com
 
 
